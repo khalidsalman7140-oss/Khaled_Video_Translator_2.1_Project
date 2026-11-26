@@ -1,0 +1,11 @@
+android/.gradle/
+android/.kotlin/
+android/**/build/
+android/local.properties
+backend/models/
+**/__pycache__/
+*.keystore
+.env
+
+.venv/
+*.part

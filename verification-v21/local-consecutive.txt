@@ -1,0 +1,10 @@
+queued waiting 0
+running transcribing 12
+running transcribing 12
+running rendering 89
+done complete 100
+{"source": "en", "target": "ar", "duration_ms": 20173, "segments": 2, "seconds": 12.03}
+running audio 5
+running translating 84
+done complete 100
+{"source": "en", "target": "fr", "duration_ms": 11000, "segments": 1, "seconds": 6.01}

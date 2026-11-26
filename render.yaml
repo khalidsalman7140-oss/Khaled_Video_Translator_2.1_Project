@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: khaled-ai-video-translator
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: MAX_UPLOAD_MB
+        value: '64'
+      - key: MAX_VIDEO_SECONDS
+        value: '300'
+      - key: JOB_TTL_SECONDS
+        value: '7200'
+      - key: CPU_THREADS
+        value: '1'
+      - key: LOW_MEMORY
+        value: '1'
+      - key: ENABLE_YOUTUBE
+        value: '1'

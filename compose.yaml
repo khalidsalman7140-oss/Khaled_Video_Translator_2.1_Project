@@ -1,0 +1,9 @@
+services:
+  translator:
+    build: ./backend
+    ports:
+      - "127.0.0.1:8000:10000"
+    environment:
+      MAX_UPLOAD_MB: '200'
+      MAX_VIDEO_SECONDS: '1800'
+      CPU_THREADS: '2'
